@@ -1,10 +1,10 @@
 /* ===== À REMPLIR : l'URL de déploiement Apps Script (elle finit par /exec) ===== */
 window.DGS={
- SCRIPT_URL:"COLLEZ_ICI_L_URL_APPS_SCRIPT",
+ SCRIPT_URL:"https://script.google.com/macros/s/AKfycbwJVivqs7swYD8QnwiHCr3IGAy9C3o-RYss8BISsv7ZW66uP2UCrHYdi9BqGKs_55B8TA/exec",
  SONCOPAY_WORKER:"https://soncopaypaiement.lapatience195.workers.dev",
  FEDAPAY_PK:"pk_live_oKeXX1TaDms3pgEnXHrDCPAE",
  WHATSAPP:"22990637844",
- FRAIS_PCT:0.8   /* doit être identique à FRAIS_PCT dans code.gs */
+ FRAIS_PCT:1   /* doit être identique à FRAIS_PCT dans code.gs */
 };
 DGS.get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
 DGS.set=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
